@@ -1,5 +1,5 @@
 # aulaDevops
 aula 5.3.26
 
-Estou apreendendo usar o gitHub!
-Para isso precismos estudar.
+Estou aprendendo usar o gitHub!
+Para isso há uma necessidade constante de estudar e melhorar a cada dia.
